@@ -1,0 +1,35 @@
+{
+  "name": "claude-session-manager",
+  "version": "1.0.0",
+  "description": "macOS app for browsing and managing Claude Code sessions",
+  "main": "install.js",
+  "bin": {
+    "claude-session-manager": "./cli.js"
+  },
+  "scripts": {
+    "postinstall": "node install.js",
+    "uninstall": "node uninstall.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CryoThrust/ClaudeSessionManager.git"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "session",
+    "manager",
+    "macos",
+    "terminal"
+  ],
+  "author": "CryoThrust",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/CryoThrust/ClaudeSessionManager/issues"
+  },
+  "homepage": "https://github.com/CryoThrust/ClaudeSessionManager#readme",
+  "os": ["darwin"],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

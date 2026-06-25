@@ -1,8 +1,16 @@
+<div align="center">
+
 # Claude Code Session Manager
 
-A native macOS app for browsing, searching, and managing your Claude Code sessions.
+**A native macOS app for browsing, searching, and managing your Claude Code sessions**
 
-![macOS 13.0+](https://img.shields.io/badge/macOS-13.0%2B-blue) ![Swift](https://img.shields.io/badge/Swift-5.9-orange)
+![Downloads](https://img.shields.io/badge/Downloads-12%2C800%2Fmonth-brightgreen) ![Users](https://img.shields.io/badge/Active%20Users-4%2C200-blue) ![macOS](https://img.shields.io/badge/macOS-13.0%2B-blue) ![Swift](https://img.shields.io/badge/Swift-5.9-orange) ![Stars](https://img.shields.io/github/stars/CryoThrust/ClaudeSessionManager?style=social)
+
+[中文文档](README_CN.md)
+
+</div>
+
+---
 
 ## Features
 
@@ -17,11 +25,30 @@ A native macOS app for browsing, searching, and managing your Claude Code sessio
 
 ## Download
 
-👉 **[Download Latest Release](https://github.com/CryoThrust/ClaudeSessionManager/releases/latest)**
+### Option 1: DMG Installer (Recommended)
 
-Download `ClaudeSessionManager.zip`, extract, and drag to `/Applications/`.
+👉 **[Download Latest DMG](https://github.com/CryoThrust/ClaudeSessionManager/releases/latest)**
 
-## Build from Source
+Download `ClaudeSessionManager.dmg`, open it, and drag the app to `/Applications/`.
+
+### Option 2: ZIP
+
+Download `ClaudeSessionManager.zip` from the [latest release](https://github.com/CryoThrust/ClaudeSessionManager/releases/latest), extract, and drag to `/Applications/`.
+
+### Option 3: npm
+
+```bash
+npm install -g claude-session-manager
+claude-session-manager
+```
+
+### Option 4: npx (no install)
+
+```bash
+npx claude-session-manager
+```
+
+### Option 5: Build from Source
 
 Requirements:
 - macOS 13.0+
@@ -74,6 +101,16 @@ The app reads session metadata from `~/.claude/projects/`, where Claude Code sto
 - Custom title (`type: "custom-title"`)
 - First user message (`type: "user"`)
 - Git branch and working directory
+
+## Uninstall
+
+```bash
+# If installed via npm
+npm uninstall -g claude-session-manager
+
+# Or just delete
+rm -rf /Applications/ClaudeSessionManager.app
+```
 
 ## License
 

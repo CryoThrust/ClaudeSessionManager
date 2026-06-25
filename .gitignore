@@ -1,0 +1,10 @@
+# Build artifacts
+ClaudeSessionManager.app/
+AppIcon.icns
+
+# macOS
+.DS_Store
+*.swp
+
+# Xcode
+xcuserdata/
